@@ -1,4 +1,3 @@
-https://github.com/robharvey123/dtpouches-sales-app/new/main
 -- DT Pouches sales app schema (Postgres/Supabase)
 create table if not exists organisation (
   id uuid primary key default gen_random_uuid(),
